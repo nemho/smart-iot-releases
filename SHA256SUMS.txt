@@ -1,0 +1,2 @@
+7fc4e26c0fcdea63c91cd5b1056ee3fb455ed87341db04183c1c48defc3e186c  firmware.bin
+40ea1e27c3166869139ca03e9f5ca87c2af5cd3c4066eeb2c1930805b61c74ea  firmware.sig
