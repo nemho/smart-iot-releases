@@ -1,5 +1,20 @@
 # Release Notes
 
+## v0.18.1
+
+- **Target:** `esp32` (`ESP32_PROTOTYPE_V1`)
+- **Image size:** `1357776` bytes
+- **Signing algorithm:** `RSA-PKCS1-v1_5-SHA256`
+- **SHA-256 (`firmware.bin`):** `2e4ded96b8d7df112d58cd64901da1959464cd11f4503507764ae202a4e9f43e`
+- **SHA-256 (`firmware.sig`):** `fe3d3e64bc41af4f0dfe580b8cf13ab751c5bd91c6d6264ec589fe2b5e752643`
+
+### Highlights
+
+- Browser-based GitHub Releases OTA upgrade support (checks current vs. latest release and prompts before downloading and upgrading).
+- Manual custom device token setup in the captive portal and BLE flows, replacing auto-generated 64-hex tokens.
+- Verified HTTPS downloads with embedded CA bundle, SHA-256 checksum validation, and detached RSA-3072 signature verification.
+- Standalone rollback confirmation once connected to Wi-Fi and serving local HTTP.
+
 ## v0.18.0
 
 - **Target:** `esp32` (`ESP32_PROTOTYPE_V1`)
