@@ -1,10 +1,10 @@
 {
   "product": "Smart IoT Platform",
-  "version": "0.18.1",
+  "version": "0.18.2",
   "chip": "esp32",
   "board": "ESP32_PROTOTYPE_V1",
-  "sizeBytes": 1357776,
-  "sha256": "2e4ded96b8d7df112d58cd64901da1959464cd11f4503507764ae202a4e9f43e",
+  "sizeBytes": 1358176,
+  "sha256": "cc649a7e39e5b2b19c68212a11d58549547d2b947773c68bc3058dfaa4257a73",
   "firmware": "firmware.bin",
   "signature": "firmware.sig",
   "signatureAlgorithm": "RSA-PKCS1-v1_5-SHA256"

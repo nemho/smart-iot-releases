@@ -13,19 +13,19 @@ Public distribution repository for compiled, signed ESP32 OTA firmware releases 
 
 ## Latest Release
 
-- **Version:** `0.18.1`
+- **Version:** `0.18.2`
 - **Target:** `esp32` (`ESP32_PROTOTYPE_V1`)
-- **Size:** `1357776` bytes
-- **SHA-256 (`firmware.bin`):** `2e4ded96b8d7df112d58cd64901da1959464cd11f4503507764ae202a4e9f43e`
+- **Size:** `1358176` bytes
+- **SHA-256 (`firmware.bin`):** `cc649a7e39e5b2b19c68212a11d58549547d2b947773c68bc3058dfaa4257a73`
 
 ## Download URLs
 
 - Latest manifest (branch): `https://raw.githubusercontent.com/nemho/smart-iot-releases/main/manifest.json`
 - Latest checksums (branch): `https://raw.githubusercontent.com/nemho/smart-iot-releases/main/SHA256SUMS.txt`
-- Release `v0.18.1` firmware: `https://github.com/nemho/smart-iot-releases/releases/download/v0.18.1/firmware.bin`
-- Release `v0.18.1` signature: `https://github.com/nemho/smart-iot-releases/releases/download/v0.18.1/firmware.sig`
-- Release `v0.18.1` manifest: `https://github.com/nemho/smart-iot-releases/releases/download/v0.18.1/manifest.json`
-- Release `v0.18.1` checksums: `https://github.com/nemho/smart-iot-releases/releases/download/v0.18.1/SHA256SUMS.txt`
+- Release `v0.18.2` firmware: `https://github.com/nemho/smart-iot-releases/releases/download/v0.18.2/firmware.bin`
+- Release `v0.18.2` signature: `https://github.com/nemho/smart-iot-releases/releases/download/v0.18.2/firmware.sig`
+- Release `v0.18.2` manifest: `https://github.com/nemho/smart-iot-releases/releases/download/v0.18.2/manifest.json`
+- Release `v0.18.2` checksums: `https://github.com/nemho/smart-iot-releases/releases/download/v0.18.2/SHA256SUMS.txt`
 
 ## Verification
 

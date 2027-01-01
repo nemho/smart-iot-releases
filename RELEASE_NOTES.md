@@ -1,5 +1,18 @@
 # Release Notes
 
+## v0.18.2
+
+- **Target:** `esp32` (`ESP32_PROTOTYPE_V1`)
+- **Image size:** `1358176` bytes
+- **Signing algorithm:** `RSA-PKCS1-v1_5-SHA256`
+- **SHA-256 (`firmware.bin`):** `cc649a7e39e5b2b19c68212a11d58549547d2b947773c68bc3058dfaa4257a73`
+- **SHA-256 (`firmware.sig`):** `a039834e376354d58b8022363a2a22ffe23f2bf671dc01893e91b4ce2b71369b`
+
+### Highlights
+
+- Increased OTA HTTP client RX/TX buffers (`6144` / `2048`) to handle GitHub Release `302` redirects (`release-assets.githubusercontent.com` signed URLs and CSP headers) reliably.
+- Improved OTA download error reporting in status responses.
+
 ## v0.18.1
 
 - **Target:** `esp32` (`ESP32_PROTOTYPE_V1`)
