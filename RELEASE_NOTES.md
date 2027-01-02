@@ -1,5 +1,18 @@
 # Release Notes
 
+## v0.19.2
+
+- **Target:** `esp32` (`ESP32_PROTOTYPE_V1`)
+- **Image size:** `1400048` bytes
+- **Signing algorithm:** `RSA-PKCS1-v1_5-SHA256`
+- **SHA-256 (`firmware.bin`):** `cd615eb7e5ecbffb0f1cf2f51081ebd052199064cdfc6e1fd3f6fa658193a96f`
+- **SHA-256 (`firmware.sig`):** `1dac85c778e9b9862b16505e55b87d02243a438941d1c90b26e8a6c2cadd67a6`
+
+### Highlights
+
+- Hardened GitHub OTA downloads in `ota_manager` against unreachable/blackholed CDN IPs (resolves all IPv4 addresses, fast 2.5 s TCP probe, manual HTTPS redirect handling with full TLS SNI/CN check via `common_name`, `dns_clear_cache()` retry, and detailed `ip=` / `firmware.bin` errors).
+- Added a **Settings** menu on the device web UI (`http://<ESP32_IP>/`) with **Local Token**, **Restart Device** (`POST /api/v1/system/restart`), and **Factory Reset** (`POST /api/v1/system/reset`).
+
 ## v0.19.1
 
 - **Target:** `esp32` (`ESP32_PROTOTYPE_V1`)
