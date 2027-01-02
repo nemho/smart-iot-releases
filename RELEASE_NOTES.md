@@ -1,5 +1,36 @@
 # Release Notes
 
+## v0.19.1
+
+- **Target:** `esp32` (`ESP32_PROTOTYPE_V1`)
+- **Image size:** `1392880` bytes
+- **Signing algorithm:** `RSA-PKCS1-v1_5-SHA256`
+- **SHA-256 (`firmware.bin`):** `0449238ae0b7d75c468d5ed3a4f0e7afb13554fbd1f15c4e588b38fc0c7e486c`
+- **SHA-256 (`firmware.sig`):** `45e6c58412c2a591473a971bf82b5c07bd974c5f2074e693f64d6c4469265690`
+
+### Highlights
+
+- Added browser-based **IR Transceiver** configuration and testing card in the ESP32 web UI (`http://<ESP32_IP>/`) with no serial cable required.
+- Added `GET /api/v1/ir` returning live TX/RX pin assignment, readiness, carrier frequency, RX polarity, last frame, and saved IR codes.
+- Enabled authenticated local HTTP/BLE API access for `ir config`, `ir carrier`, `ir rxpol`, `ir disable`, and `ir clear` (cloud remains restricted).
+- Dynamic TX/RX GPIO dropdowns populated from `GET /api/v1/gpio` and `GET /api/v1/ir`, including support for swapping currently assigned `IR_TX`/`IR_RX` pins.
+- One-tap **Test Receive (5s)**, **Show Last**, **Test TX**, **Learn (10s)**, and saved-code **Send** / **Delete** controls directly in the UI.
+
+## v0.19.0
+
+- **Target:** `esp32` (`ESP32_PROTOTYPE_V1`)
+- **Image size:** `1385200` bytes
+- **Signing algorithm:** `RSA-PKCS1-v1_5-SHA256`
+- **SHA-256 (`firmware.bin`):** `b7806073559bf79a0cd7910458fbefd9b262c29aa2316a832d8e17a2eba3eaff`
+- **SHA-256 (`firmware.sig`):** `ba6f97eb7afdc6fa75f063c5586bc50475c59690f9e504e575a1a92fe59c074c`
+
+### Highlights
+
+- Added `ir_transceiver` component using ESP-IDF v5.5.7 RMT TX/RX (`driver/rmt_tx.h`, `driver/rmt_rx.h`, `driver/rmt_encoder.h`) with configurable carrier frequency (30-56 kHz, default 38 kHz, 33% duty) and RX polarity (`low` for demodulators, `high` for phototransistors).
+- Supports NEC encode/decode (standard 8-bit & extended 16-bit address), raw microsecond pulse TX/RX, and up to 16 named IR codes stored in NVS (`ircfg`).
+- Starts safely unconfigured with no GPIOs claimed until configured; claims/releases pins via `GpioManager`.
+- Preserves legacy `ir status` (`ir_01` digital input) while routing all other `ir ...` commands over USB, Local HTTP/BLE API, and Cloud.
+
 ## v0.18.2
 
 - **Target:** `esp32` (`ESP32_PROTOTYPE_V1`)
